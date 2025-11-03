@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <defs>
+    <style>
+      .chalkboard { fill: #2d3e2e; }
+      .chalk-garnet { stroke: #a04858; fill: none; stroke-width: 2.5; stroke-linecap: round; }
+      .chalk-gold { stroke: #E5D4A5; fill: none; stroke-width: 2.5; stroke-linecap: round; }
+      .chalk-text { fill: #E5D4A5; font-family: 'Courier New', monospace; font-weight: bold; }
+      .chalk-text-garnet { fill: #a04858; font-family: 'Courier New', monospace; font-weight: bold; }
+    </style>
+    <filter id="chalk">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  
+  <!-- Chalkboard background -->
+  <rect x="0" y="0" width="400" height="200" class="chalkboard"/>
+  
+  <!-- Chalk dust texture -->
+  <rect x="0" y="0" width="400" height="200" fill="white" opacity="0.02"/>
+  
+  <!-- Top play diagram -->
+  <g opacity="0.7">
+    <circle cx="80" cy="30" r="6" class="chalk-gold"/>
+    <circle cx="120" cy="30" r="6" class="chalk-gold"/>
+    <circle cx="160" cy="30" r="6" class="chalk-gold"/>
+    
+    <path d="M 80 30 L 80 50 L 60 65" class="chalk-gold"/>
+    <polygon points="60,65 63,58 66,63" fill="#E5D4A5"/>
+    
+    <path d="M 120 30 L 120 70" class="chalk-gold"/>
+    <polygon points="120,70 117,63 123,63" fill="#E5D4A5"/>
+    
+    <path d="M 160 30 L 160 50 L 180 65" class="chalk-gold"/>
+    <polygon points="180,65 177,58 174,63" fill="#E5D4A5"/>
+  </g>
+  
+  <!-- Main text -->
+  <text x="200" y="105" text-anchor="middle" class="chalk-text-garnet" font-size="48" filter="url(#chalk)">BCS</text>
+  <text x="200" y="140" text-anchor="middle" class="chalk-gold" font-size="32" filter="url(#chalk)" font-family="'Arial', sans-serif" font-weight="700">Art</text>
+  
+  <!-- Bottom play diagram -->
+  <g opacity="0.7">
+    <g transform="translate(260, 170)">
+      <line x1="-5" y1="-5" x2="5" y2="5" class="chalk-garnet"/>
+      <line x1="5" y1="-5" x2="-5" y2="5" class="chalk-garnet"/>
+    </g>
+    
+    <g transform="translate(300, 170)">
+      <line x1="-5" y1="-5" x2="5" y2="5" class="chalk-garnet"/>
+      <line x1="5" y1="-5" x2="-5" y2="5" class="chalk-garnet"/>
+    </g>
+    
+    <g transform="translate(340, 170)">
+      <line x1="-5" y1="-5" x2="5" y2="5" class="chalk-garnet"/>
+      <line x1="5" y1="-5" x2="-5" y2="5" class="chalk-garnet"/>
+    </g>
+    
+    <path d="M 260 170 Q 270 150, 280 140" class="chalk-garnet"/>
+    <polygon points="280,140 277,147 274,143" fill="#a04858"/>
+    
+    <path d="M 300 170 L 300 140" class="chalk-garnet"/>
+    <polygon points="300,140 297,147 303,147" fill="#a04858"/>
+    
+    <path d="M 340 170 Q 330 150, 320 140" class="chalk-garnet"/>
+    <polygon points="320,140 323,147 326,143" fill="#a04858"/>
+  </g>
+  
+  <!-- Left side formation -->
+  <g opacity="0.6">
+    <circle cx="30" cy="100" r="5" class="chalk-gold"/>
+    <path d="M 35 100 L 70 100" class="chalk-gold" stroke-dasharray="2,2"/>
+  </g>
+  
+  <!-- Right side formation -->
+  <g opacity="0.6">
+    <circle cx="370" cy="100" r="5" class="chalk-gold"/>
+    <path d="M 365 100 L 330 100" class="chalk-gold" stroke-dasharray="2,2"/>
+  </g>
+  
+  <!-- Spear-like accent -->
+  <path d="M 200 150 L 200 165 L 195 160 L 200 165 L 205 160" class="chalk-garnet" stroke-width="2"/>
+</svg>
