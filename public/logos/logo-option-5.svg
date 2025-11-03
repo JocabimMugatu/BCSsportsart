@@ -1,0 +1,25 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Option 5: Classic Vintage Sports Style -->
+  <defs>
+    <style>
+      .vintage-text { font-family: 'Athletic', Impact, Arial Black, sans-serif; }
+    </style>
+  </defs>
+  
+  <!-- Banner ribbon background -->
+  <path d="M 10 20 L 160 20 L 165 30 L 160 40 L 10 40 L 15 30 Z" fill="#782F40" stroke="#CFA67A" stroke-width="1.5"/>
+  
+  <!-- BCS in vintage athletic style -->
+  <text x="85" y="35" font-family="Impact, Arial Black, sans-serif" font-size="18" font-weight="900" fill="#CFA67A" text-anchor="middle" letter-spacing="6">BCS</text>
+  
+  <!-- Sports Art arched below -->
+  <text x="20" y="52" font-family="Arial, sans-serif" font-size="10" font-weight="600" fill="#782F40" letter-spacing="3">SPORTS</text>
+  <text x="90" y="52" font-family="Arial, sans-serif" font-size="10" font-weight="600" fill="#782F40" letter-spacing="3">ART</text>
+  
+  <!-- Vintage stars -->
+  <path d="M 12 30 l 2 -2 l 2 2 l -1 -2.5 l 2 -1 l -2.5 0 l -1 -2.5 l -1 2.5 l -2.5 0 l 2 1 Z" fill="#CFA67A"/>
+  <path d="M 157 30 l 2 -2 l 2 2 l -1 -2.5 l 2 -1 l -2.5 0 l -1 -2.5 l -1 2.5 l -2.5 0 l 2 1 Z" fill="#CFA67A"/>
+  
+  <!-- Established year -->
+  <text x="70" y="56" font-family="Arial, sans-serif" font-size="6" fill="#782F40" letter-spacing="1">EST. 2013</text>
+</svg>

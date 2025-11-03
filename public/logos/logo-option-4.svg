@@ -1,0 +1,26 @@
+<svg width="200" height="70" viewBox="0 0 200 70" xmlns="http://www.w3.org/2000/svg">
+  <!-- Option 4: Modern Geometric with Split Design -->
+  <defs>
+    <linearGradient id="modernGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#782F40;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#CFA67A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#782F40;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Geometric B shape -->
+  <path d="M 15 15 L 15 45 L 30 45 Q 40 45 40 37.5 Q 40 30 30 30 L 15 30 L 30 30 Q 38 30 38 22.5 Q 38 15 30 15 Z" fill="#782F40"/>
+  
+  <!-- Modern diagonal split -->
+  <line x1="45" y1="15" x2="52" y2="45" stroke="#CFA67A" stroke-width="2"/>
+  
+  <!-- BCS text with modern spacing -->
+  <text x="60" y="30" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#782F40" letter-spacing="5">BCS</text>
+  
+  <!-- Sports Art subtitle -->
+  <text x="60" y="45" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#782F40" letter-spacing="4">SPORTS ART</text>
+  
+  <!-- Accent dots -->
+  <circle cx="60" cy="50" r="1.5" fill="#CFA67A"/>
+  <circle cx="120" cy="50" r="1.5" fill="#CFA67A"/>
+</svg>
