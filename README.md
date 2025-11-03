@@ -2,6 +2,8 @@
 
 A modern ecommerce experience for Bryan Stork's championship memorabilia collection. Built with React, TypeScript, Vite, Tailwind CSS, and Stripe.
 
+> **✅ Latest Update (Nov 3, 2025)**: Fixed Netlify blank page issue by removing redundant redirect configuration. See [FIX_SUMMARY.md](FIX_SUMMARY.md) for details.
+
 ## Table of Contents
 
 - [Getting Started](#getting-started)

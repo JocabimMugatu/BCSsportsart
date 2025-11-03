@@ -196,10 +196,16 @@ If environment variables are NOT set:
 
 ### Routing Issues
 
+**Problem**: Blank page on Netlify deployment
+- **Solution**: Ensure you're using ONLY `public/_redirects` for SPA routing (not netlify.toml redirects)
+- **Solution**: Verify `_redirects` file contains: `/*    /index.html   200`
+- **Solution**: Clear Netlify cache and redeploy
+- **Solution**: Check browser console for JavaScript errors
+
 **Problem**: 404 errors when refreshing pages
-- **Solution**: Verify `netlify.toml` has redirect rules
-- **Solution**: Check that `public/_redirects` exists
-- **Solution**: Ensure publish directory is `dist`
+- **Solution**: Check that `public/_redirects` exists with proper SPA rule
+- **Solution**: Ensure publish directory is `dist` in netlify.toml
+- **Solution**: Verify _redirects file is copied to dist/ folder
 - **Solution**: Clear browser cache and try again
 
 **Problem**: Assets (images, CSS, JS) not loading
