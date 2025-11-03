@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BCS Sports Art - Logo Options Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #faf8f3 0%, #f5f2ed 100%);
+            padding: 40px 20px;
+            color: #782F40;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            font-family: 'Oswald', sans-serif;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            color: #782F40;
+        }
+        
+        .subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #782F40;
+            opacity: 0.7;
+            margin-bottom: 3rem;
+        }
+        
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .logo-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(120, 47, 64, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid rgba(207, 166, 122, 0.2);
+        }
+        
+        .logo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(120, 47, 64, 0.15);
+        }
+        
+        .logo-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .logo-number {
+            display: inline-block;
+            background: #782F40;
+            color: #CFA67A;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+        
+        .logo-title {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #782F40;
+            letter-spacing: 0.05em;
+        }
+        
+        .logo-preview {
+            background: linear-gradient(135deg, #faf8f3 0%, #ffffff 100%);
+            border: 2px solid rgba(207, 166, 122, 0.3);
+            border-radius: 15px;
+            padding: 40px 20px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 150px;
+        }
+        
+        .logo-preview img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .logo-description {
+            color: #782F40;
+            opacity: 0.8;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .logo-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        
+        .tag {
+            background: rgba(207, 166, 122, 0.2);
+            color: #782F40;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+        }
+        
+        .dark-bg-preview {
+            background: #782F40;
+            margin-top: 20px;
+        }
+        
+        .section-title {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin: 60px 0 30px 0;
+            text-align: center;
+            color: #782F40;
+        }
+        
+        .color-palette {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+        
+        .color-swatch {
+            text-align: center;
+        }
+        
+        .color-box {
+            width: 120px;
+            height: 120px;
+            border-radius: 15px;
+            margin-bottom: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border: 3px solid white;
+        }
+        
+        .color-label {
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+            color: #782F40;
+        }
+        
+        .color-code {
+            font-family: 'Courier New', monospace;
+            font-size: 0.85rem;
+            color: #782F40;
+            opacity: 0.7;
+        }
+        
+        .implementation-guide {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 40px;
+            box-shadow: 0 10px 30px rgba(120, 47, 64, 0.1);
+            border: 2px solid rgba(207, 166, 122, 0.2);
+        }
+        
+        .implementation-guide h3 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.5rem;
+            letter-spacing: 0.1em;
+            margin-bottom: 20px;
+            color: #782F40;
+        }
+        
+        .implementation-guide pre {
+            background: #faf8f3;
+            padding: 20px;
+            border-radius: 10px;
+            overflow-x: auto;
+            font-size: 0.9rem;
+            border: 1px solid rgba(207, 166, 122, 0.3);
+        }
+        
+        .implementation-guide code {
+            font-family: 'Courier New', monospace;
+            color: #782F40;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .logo-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .color-palette {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>BCS Sports Art</h1>
+        <p class="subtitle">5 Logo Design Options for Review</p>
+        
+        <div class="logo-grid">
+            <!-- Logo Option 1 -->
+            <div class="logo-card">
+                <div class="logo-header">
+                    <div class="logo-number">Option 1</div>
+                    <h2 class="logo-title">Bold Stacked with Trophy</h2>
+                </div>
+                <div class="logo-preview">
+                    <img src="logo-option-1.svg" alt="Logo Option 1">
+                </div>
+                <div class="logo-preview dark-bg-preview">
+                    <img src="logo-option-1.svg" alt="Logo Option 1 on Dark">
+                </div>
+                <p class="logo-description">
+                    Modern and achievement-focused design featuring a championship trophy icon. Clean typography with bold BCS lettering and elegant serif subtitle.
+                </p>
+                <div class="logo-tags">
+                    <span class="tag">Modern</span>
+                    <span class="tag">Achievement</span>
+                    <span class="tag">Clean</span>
+                </div>
+            </div>
+            
+            <!-- Logo Option 2 -->
+            <div class="logo-card">
+                <div class="logo-header">
+                    <div class="logo-number">Option 2</div>
+                    <h2 class="logo-title">Shield/Badge Design</h2>
+                </div>
+                <div class="logo-preview">
+                    <img src="logo-option-2.svg" alt="Logo Option 2">
+                </div>
+                <div class="logo-preview dark-bg-preview">
+                    <img src="logo-option-2.svg" alt="Logo Option 2 on Dark">
+                </div>
+                <p class="logo-description">
+                    Traditional sports emblem with shield shape and gradient fill. Features BCS monogram in gold with star accent for authenticity.
+                </p>
+                <div class="logo-tags">
+                    <span class="tag">Traditional</span>
+                    <span class="tag">Premium</span>
+                    <span class="tag">Athletic</span>
+                </div>
+            </div>
+            
+            <!-- Logo Option 3 -->
+            <div class="logo-card">
+                <div class="logo-header">
+                    <div class="logo-number">Option 3</div>
+                    <h2 class="logo-title">Circular Emblem</h2>
+                </div>
+                <div class="logo-preview">
+                    <img src="logo-option-3.svg" alt="Logo Option 3">
+                </div>
+                <div class="logo-preview dark-bg-preview">
+                    <img src="logo-option-3.svg" alt="Logo Option 3 on Dark">
+                </div>
+                <p class="logo-description">
+                    Classic circular emblem with elegant serif typography. Includes "EST. CHAMPIONSHIP LEGACY" tagline with decorative flourish.
+                </p>
+                <div class="logo-tags">
+                    <span class="tag">Elegant</span>
+                    <span class="tag">Versatile</span>
+                    <span class="tag">Sophisticated</span>
+                </div>
+            </div>
+            
+            <!-- Logo Option 4 -->
+            <div class="logo-card">
+                <div class="logo-header">
+                    <div class="logo-number">Option 4</div>
+                    <h2 class="logo-title">Modern Geometric</h2>
+                </div>
+                <div class="logo-preview">
+                    <img src="logo-option-4.svg" alt="Logo Option 4">
+                </div>
+                <div class="logo-preview dark-bg-preview">
+                    <img src="logo-option-4.svg" alt="Logo Option 4 on Dark">
+                </div>
+                <p class="logo-description">
+                    Contemporary design with custom geometric B letterform. Features diagonal separator and ultra-wide letter spacing for modern appeal.
+                </p>
+                <div class="logo-tags">
+                    <span class="tag">Contemporary</span>
+                    <span class="tag">Minimal</span>
+                    <span class="tag">Digital-First</span>
+                </div>
+            </div>
+            
+            <!-- Logo Option 5 -->
+            <div class="logo-card">
+                <div class="logo-header">
+                    <div class="logo-number">Option 5</div>
+                    <h2 class="logo-title">Classic Vintage Sports</h2>
+                </div>
+                <div class="logo-preview">
+                    <img src="logo-option-5.svg" alt="Logo Option 5">
+                </div>
+                <div class="logo-preview dark-bg-preview">
+                    <img src="logo-option-5.svg" alt="Logo Option 5 on Dark">
+                </div>
+                <p class="logo-description">
+                    Retro athletic style with banner ribbon design. Includes vintage star accents and "EST. 2013" establishment date.
+                </p>
+                <div class="logo-tags">
+                    <span class="tag">Vintage</span>
+                    <span class="tag">Retro</span>
+                    <span class="tag">Distinctive</span>
+                </div>
+            </div>
+        </div>
+        
+        <h2 class="section-title">Brand Color Palette</h2>
+        <div class="color-palette">
+            <div class="color-swatch">
+                <div class="color-box" style="background-color: #782F40;"></div>
+                <div class="color-label">Garnet</div>
+                <div class="color-code">#782F40</div>
+            </div>
+            <div class="color-swatch">
+                <div class="color-box" style="background-color: #CFA67A;"></div>
+                <div class="color-label">Gold</div>
+                <div class="color-code">#CFA67A</div>
+            </div>
+            <div class="color-swatch">
+                <div class="color-box" style="background-color: #faf8f3; border: 2px solid #CFA67A;"></div>
+                <div class="color-label">Background</div>
+                <div class="color-code">#FAF8F3</div>
+            </div>
+        </div>
+        
+        <div class="implementation-guide">
+            <h3>How to Implement</h3>
+            <p style="margin-bottom: 20px; color: #782F40; opacity: 0.8;">
+                To use any of these logos in your site header, update <code>src/components/layout/Header.tsx</code>:
+            </p>
+            <pre><code>&lt;Link to="/" className="flex items-center" onClick={handleNavigate}&gt;
+  &lt;img 
+    src="/logos/logo-option-1.svg" 
+    alt="BCS Sports Art" 
+    className="h-10"
+  /&gt;
+&lt;/Link&gt;</code></pre>
+            <p style="margin-top: 20px; color: #782F40; opacity: 0.8;">
+                Replace <code>logo-option-1.svg</code> with any option (1-5). All logos are scalable SVG files optimized for web use.
+            </p>
+        </div>
+        
+        <div style="text-align: center; margin-top: 60px; padding-top: 40px; border-top: 2px solid rgba(207, 166, 122, 0.3);">
+            <p style="color: #782F40; opacity: 0.7; font-size: 0.9rem;">
+                For detailed specifications and design rationale, see <strong>LOGO_OPTIONS.md</strong>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
