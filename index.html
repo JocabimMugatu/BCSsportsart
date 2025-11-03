@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BCS Art - Sports Art Gallery</title>
+    <meta name="description" content="Florida State sports art gallery featuring unique playsheet-inspired designs celebrating the Seminoles.">
+    <meta name="theme-color" content="#782F40">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="public/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="public/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="public/favicons/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="public/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="public/site.webmanifest">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+        }
+        
+        nav {
+            background: white;
+            padding: 20px 40px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-container img {
+            height: 60px;
+            width: auto;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: #782F40;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #8d3a4d;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #782F40 0%, #8d3a4d 100%);
+            color: white;
+            padding: 100px 40px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 24px;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        .features {
+            padding: 80px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .features h2 {
+            text-align: center;
+            font-size: 42px;
+            color: #782F40;
+            margin-bottom: 60px;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+        
+        .feature-card {
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            color: #782F40;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+        
+        .feature-card p {
+            color: #666;
+        }
+        
+        .logo-preview {
+            background: #f5f5f5;
+            padding: 80px 40px;
+            text-align: center;
+        }
+        
+        .logo-preview h2 {
+            font-size: 36px;
+            color: #782F40;
+            margin-bottom: 40px;
+        }
+        
+        .logo-preview .logo-large {
+            background: white;
+            padding: 60px;
+            border-radius: 15px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+        
+        .logo-preview img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .logo-preview .cta-button {
+            display: inline-block;
+            background: #782F40;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        
+        .logo-preview .cta-button:hover {
+            background: #8d3a4d;
+        }
+        
+        footer {
+            background: #2d3e2e;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        footer .footer-logo {
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .logo-container img {
+                height: 45px;
+            }
+            
+            .nav-links {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            footer .footer-logo {
+                max-width: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo-container">
+            <a href="#home">
+                <img src="public/logo.svg" alt="BCS Art Logo">
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <section class="hero">
+        <h1>Welcome to BCS Art</h1>
+        <p>Where Florida State passion meets football artistry. Discover unique playsheet-inspired designs celebrating the Seminoles.</p>
+    </section>
+    
+    <section class="features">
+        <h2>Our Collection</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Unique Designs</h3>
+                <p>Each piece combines FSU pride with authentic football playsheet aesthetics.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏈</div>
+                <h3>Playbook Style</h3>
+                <p>Featuring X's, O's, routes, and formations inspired by real coach's playsheets.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>FSU Spirit</h3>
+                <p>Garnet and Gold colors with Seminole-inspired motifs throughout.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="logo-preview">
+        <h2>Our Brand Identity</h2>
+        <div class="logo-large">
+            <img src="public/logo.svg" alt="BCS Art Logo - Full Display">
+        </div>
+    </section>
+    
+    <footer>
+        <img src="public/logo.svg" alt="BCS Art Logo" class="footer-logo">
+        <p>&copy; 2024 BCS Art. Celebrating Florida State football with artistic flair.</p>
+        <p style="margin-top: 10px; font-size: 14px; opacity: 0.8;">Not officially affiliated with Florida State University</p>
+    </footer>
+</body>
+</html>
