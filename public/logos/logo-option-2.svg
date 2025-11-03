@@ -1,0 +1,22 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Option 2: Shield/Badge Design -->
+  <defs>
+    <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#782F40;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5A1F2F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Shield background -->
+  <path d="M 30 8 L 40 8 L 45 12 L 45 35 L 35 45 L 25 35 L 25 12 Z" fill="url(#shieldGradient)" stroke="#CFA67A" stroke-width="1.5"/>
+  
+  <!-- BCS in shield -->
+  <text x="35" y="28" font-family="Impact, Arial Black, sans-serif" font-size="14" font-weight="bold" fill="#CFA67A" text-anchor="middle" letter-spacing="2">BCS</text>
+  
+  <!-- Sports Art text -->
+  <text x="58" y="26" font-family="Oswald, Arial, sans-serif" font-size="16" font-weight="700" fill="#782F40" letter-spacing="2">SPORTS</text>
+  <text x="58" y="40" font-family="Oswald, Arial, sans-serif" font-size="16" font-weight="700" fill="#782F40" letter-spacing="2">ART</text>
+  
+  <!-- Star accent -->
+  <path d="M 35 38 l 2 -2 l 2 2 l -1 -3 l 2 -1 l -3 0 l -1 -3 l -1 3 l -3 0 l 2 1 Z" fill="#CFA67A"/>
+</svg>
