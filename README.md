@@ -1,71 +1,63 @@
-# BCS Art - FSU Playsheet-Inspired Logos
+# BCS Art - FSU Playsheet-Inspired Logo
 
-A collection of 5 unique logo designs for BCS Art that blend Florida State University imagery with football playsheet aesthetics.
+The official logo for BCS Art featuring a chalkboard-style design that blends Florida State University imagery with football playsheet aesthetics.
 
 ## Project Overview
 
-This project delivers professional logo designs that combine:
+The BCS Art logo combines:
 - **FSU Colors**: Garnet (#782F40) and Gold (#CEB888)
-- **Football Playsheet Elements**: X's and O's, route arrows, formations, field markings
+- **Football Playsheet Elements**: X's and O's, route arrows, formations
+- **Chalkboard Aesthetic**: Coaching room vibe with dark background
 - **Professional Quality**: Optimized for ecommerce and web use
 
 ## Quick Start
 
-1. **View the logos**: Open `public/logos/fsu-options/preview.html` in your browser
-2. **See it in context**: Open `index.html` to see the default logo in use
-3. **Choose your favorite**: All 5 options are available in both SVG and PNG formats
+1. **View the site**: Open `index.html` in your browser
+2. **Use the logo**: Reference `public/logo.svg` or `public/logo.png`
 
-## Logo Options
+## Logo Design
 
-### Option 1: Play Formation Integration
-Traditional playbook style with X's and O's around the text. Great for authentic sports feel.
+### Chalkboard Style
+The BCS Art logo features a nostalgic coaching room aesthetic with:
+- Dark green chalkboard background (#2d3e2e)
+- Chalk-style drawings in lighter FSU colors
+- Play diagrams above and below the text
+- O's with route arrows on top and X's with routes on bottom
+- Courier-style font for authentic chalkboard feel
+- Subtle spear accent as FSU-inspired motif
 
-### Option 2: Route-Formed Letters  
-Most creative option - the "BCS" letters are drawn using play routes. Unique brand differentiation.
-
-### Option 3: Chalkboard Style
-Coaching room aesthetic with dark chalkboard background. Perfect for dark-themed designs.
-
-### Option 4: Minimalist Modern ⭐ (Default)
-Clean contemporary design that scales perfectly. Best for professional ecommerce sites.
-
-### Option 5: Bold Graphic Statement
-Maximum visual impact with bold elements. Great for hero sections and merchandise.
+This design works exceptionally well on both light and dark backgrounds, making it versatile for various site sections.
 
 ## File Structure
 
 ```
 /
-├── index.html                          # Demo homepage using default logo
+├── index.html                    # Homepage with logo in header, hero, and footer
 ├── public/
-│   └── logos/
-│       └── fsu-options/
-│           ├── logo-fsu-option-1.svg   # SVG version of Option 1
-│           ├── logo-fsu-option-1.png   # PNG version of Option 1
-│           ├── logo-fsu-option-2.svg
-│           ├── logo-fsu-option-2.png
-│           ├── logo-fsu-option-3.svg
-│           ├── logo-fsu-option-3.png
-│           ├── logo-fsu-option-4.svg
-│           ├── logo-fsu-option-4.png
-│           ├── logo-fsu-option-5.svg
-│           ├── logo-fsu-option-5.png
-│           ├── preview.html            # Interactive preview of all logos
-│           └── README.md               # Detailed logo documentation
-└── README.md                           # This file
+│   ├── logo.svg                  # Primary logo (SVG format)
+│   ├── logo.png                  # Primary logo (PNG format)
+│   ├── favicon.ico               # Browser favicon
+│   ├── site.webmanifest          # Web app manifest
+│   └── favicons/
+│       ├── favicon-16x16.png
+│       ├── favicon-32x32.png
+│       ├── apple-touch-icon.png
+│       ├── android-chrome-192x192.png
+│       └── android-chrome-512x512.png
+└── README.md                     # This file
 ```
 
 ## Usage Examples
 
 ### HTML
 ```html
-<img src="public/logos/fsu-options/logo-fsu-option-4.svg" alt="BCS Art Logo" width="400">
+<img src="public/logo.svg" alt="BCS Art Logo" width="400">
 ```
 
 ### CSS
 ```css
 .logo {
-  background-image: url('public/logos/fsu-options/logo-fsu-option-4.svg');
+  background-image: url('public/logo.svg');
   background-size: contain;
   background-repeat: no-repeat;
 }
@@ -73,34 +65,45 @@ Maximum visual impact with bold elements. Great for hero sections and merchandis
 
 ### React/Vue/Angular
 ```jsx
-import logo from './public/logos/fsu-options/logo-fsu-option-4.svg';
+import logo from './public/logo.svg';
 
 <img src={logo} alt="BCS Art Logo" />
 ```
 
 ## Technical Specifications
 
-- **SVG Files**: 2-4KB each, infinitely scalable, vector format
-- **PNG Files**: 400px height, 17-27KB each, optimized for web
+- **SVG File**: ~4KB, infinitely scalable, vector format
+- **PNG File**: 400px height, ~26KB, optimized for web
 - **Color Palette**: 
-  - Garnet: #782F40
-  - Gold: #CEB888
-- **Backgrounds**: Optimized for light backgrounds (except Option 3)
+  - Chalkboard Background: #2d3e2e
+  - Chalk Garnet: #a04858
+  - Chalk Gold: #E5D4A5
+  - FSU Garnet: #782F40
+  - FSU Gold: #CEB888
+- **Backgrounds**: Works on both light and dark backgrounds
 - **Format**: Web-ready and print-ready
+
+## Responsive Design
+
+The logo is implemented with responsive sizing:
+- **Header/Navigation**: 60px height (45px on mobile)
+- **Footer**: 200px max-width (150px on mobile)
+- **Hero/Brand Section**: Scales based on container
+- **Favicons**: Multiple sizes for all devices and contexts
 
 ## Design Philosophy
 
-Each logo incorporates:
+The logo incorporates:
 
-1. **Playsheet Authenticity**: Real football diagram elements (X's, O's, routes, formations)
-2. **FSU Connection**: Official FSU colors and subtle Seminole-inspired motifs (spears, arrows)
-3. **Professional Quality**: Clean, scalable designs suitable for ecommerce
-4. **Playful Touch**: Flirtatious engagement with FSU branding without copying official logos
-5. **Versatility**: Works across different contexts and sizes
+1. **Playsheet Authenticity**: Real football diagram elements (X's, O's, routes)
+2. **FSU Connection**: Official FSU colors and Seminole-inspired motifs (spear accents)
+3. **Coaching Room Feel**: Chalkboard aesthetic creates nostalgic, authentic vibe
+4. **Professional Quality**: Clean, scalable design suitable for ecommerce
+5. **Versatility**: Works across different contexts, backgrounds, and sizes
 
 ## Customization
 
-All logos are provided in SVG format, making them easy to customize:
+The logo is provided in SVG format, making it easy to customize:
 - Colors can be changed by editing hex values in the SVG
 - Elements can be adjusted or removed
 - Sizes can be scaled without quality loss
@@ -110,15 +113,12 @@ All logos are provided in SVG format, making them easy to customize:
 
 - SVG: All modern browsers (Chrome, Firefox, Safari, Edge)
 - PNG: Universal support including older browsers
+- Favicons: Comprehensive support across all platforms and devices
 
 ## License & Usage
 
-These logos are created for BCS Art's exclusive use. Not officially affiliated with or endorsed by Florida State University.
-
-## Support
-
-For questions or modifications, refer to `public/logos/fsu-options/README.md` for detailed documentation of each logo option.
+This logo is created for BCS Art's exclusive use. Not officially affiliated with or endorsed by Florida State University.
 
 ---
 
-**Current Default**: Option 4 (Minimalist Modern) is set as the default logo in `index.html`. You can easily swap to any other option by changing the file reference.
+**Logo Implementation**: The chalkboard-style logo (Option 3) is implemented sitewide in the header navigation (with homepage link), footer, hero/brand section, and as favicons across all sizes and formats.

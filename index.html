@@ -4,6 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BCS Art - Sports Art Gallery</title>
+    <meta name="description" content="Florida State sports art gallery featuring unique playsheet-inspired designs celebrating the Seminoles.">
+    <meta name="theme-color" content="#782F40">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="public/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="public/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="public/favicons/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="public/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="public/site.webmanifest">
     <style>
         * {
             margin: 0;
@@ -155,12 +164,43 @@
             padding: 40px;
             text-align: center;
         }
+        
+        footer .footer-logo {
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .logo-container img {
+                height: 45px;
+            }
+            
+            .nav-links {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            footer .footer-logo {
+                max-width: 150px;
+            }
+        }
     </style>
 </head>
 <body>
     <nav>
         <div class="logo-container">
-            <img src="public/logos/fsu-options/logo-fsu-option-4.svg" alt="BCS Art Logo">
+            <a href="#home">
+                <img src="public/logo.svg" alt="BCS Art Logo">
+            </a>
         </div>
         <ul class="nav-links">
             <li><a href="#home">Home</a></li>
@@ -199,12 +239,12 @@
     <section class="logo-preview">
         <h2>Our Brand Identity</h2>
         <div class="logo-large">
-            <img src="public/logos/fsu-options/logo-fsu-option-4.svg" alt="BCS Art Logo - Full Display">
+            <img src="public/logo.svg" alt="BCS Art Logo - Full Display">
         </div>
-        <a href="public/logos/fsu-options/preview.html" class="cta-button">View All Logo Options</a>
     </section>
     
     <footer>
+        <img src="public/logo.svg" alt="BCS Art Logo" class="footer-logo">
         <p>&copy; 2024 BCS Art. Celebrating Florida State football with artistic flair.</p>
         <p style="margin-top: 10px; font-size: 14px; opacity: 0.8;">Not officially affiliated with Florida State University</p>
     </footer>
