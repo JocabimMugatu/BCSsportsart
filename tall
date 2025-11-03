@@ -1,0 +1,27 @@
+[33mcommit cbed780026cc117e0e2b76334832a523f3d58fd5[m[33m ([m[1;31morigin/feat/update-hero-image-bcs-003[m[33m)[m
+Author: engine-labs-app[bot] <140088366+engine-labs-app[bot]@users.noreply.github.com>
+Date:   Mon Nov 3 06:42:45 2025 +0000
+
+    feat(homepage): update hero image to BCS-003 'The Last Drive - All 9 Plays'
+    
+    Updates the homepage hero image to display the product image for SKU BCS-003.
+    This aligns the site visuals with the latest product focus and ensures consistency
+    with promotional and featured sections. Other hero content and layout remain
+    unchanged, preserving the responsive design and established branding. No breaking
+    changes or styling regressions expected.
+
+[1mdiff --git a/src/pages/HomePage.tsx b/src/pages/HomePage.tsx[m
+[1mindex c54d0e9..4655c26 100644[m
+[1m--- a/src/pages/HomePage.tsx[m
+[1m+++ b/src/pages/HomePage.tsx[m
+[36m@@ -51,8 +51,8 @@[m [mexport function HomePage() {[m
+             <div className="relative flex aspect-square w-full max-w-sm items-center justify-center overflow-hidden rounded-[3rem] border border-gold/40 bg-[#faf8f3]/10 shadow-2xl shadow-black/40 backdrop-blur">[m
+               <span className="absolute inset-0 bg-gradient-to-tr from-garnet/40 via-transparent to-garnet/10" aria-hidden />[m
+               <img[m
+[31m-                src="/images/products/item-1-front.webp"[m
+[31m-                alt="The Last Play Max 246 Z-Post"[m
+[32m+[m[32m                src="/images/products/item-3.webp"[m
+[32m+[m[32m                alt="The Last Drive - All 9 Plays"[m
+                 className="z-10 h-64 w-64 object-cover drop-shadow-2xl"[m
+               />[m
+             </div>[m
