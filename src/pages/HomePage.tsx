@@ -6,16 +6,16 @@ const featuredProducts = products.filter((product) => product.featured).slice(0,
 
 const highlights = [
   {
-    title: "Authentic Memorabilia",
-    description: "Officially licensed, hand-signed pieces sourced directly from Bryan Stork's personal championship archive.",
+    title: "Handcrafted Quality",
+    description: "Each piece is laser-engraved and handcrafted with precision, featuring FSU's most memorable plays and moments.",
   },
   {
-    title: "Premium Craftsmanship",
-    description: "Gallery-grade materials, archival inks, and bespoke framing to meet collector expectations.",
+    title: "Premium Materials",
+    description: "Quality hardwoods, ceramic coasters, and durable finishes that showcase attention to detail and craftsmanship.",
   },
   {
-    title: "Limited Editions",
-    description: "Numbered runs with certificates of authenticity and personal inscriptions available upon request.",
+    title: "FREE Shipping",
+    description: "Complimentary shipping on all orders, getting your FSU pride delivered straight to your door.",
   },
 ];
 
@@ -23,21 +23,14 @@ export function HomePage() {
   return (
     <div className="space-y-24 pb-24">
       <section className="relative overflow-hidden bg-gradient-to-br from-garnet to-garnet-dark text-gold">
-        <div className="absolute inset-0 opacity-20" aria-hidden>
-          <img
-            src="/images/placeholders/product-placeholder.svg"
-            alt=""
-            className="h-full w-full object-cover mix-blend-soft-light"
-          />
-        </div>
         <div className="relative mx-auto flex max-w-6xl flex-col gap-12 px-4 py-24 sm:px-6 lg:flex-row lg:items-center">
           <div className="max-w-2xl space-y-6">
-            <p className="font-heading text-sm uppercase tracking-[0.5em] text-gold/70">Bryan Stork Collection</p>
+            <p className="font-heading text-sm uppercase tracking-[0.5em] text-gold/70">BCS Sports Art</p>
             <h1 className="font-heading text-4xl uppercase tracking-[0.3em] sm:text-5xl">
-              Championship Legacy, Curated for Collectors
+              Handcrafted FSU Memorabilia & Inspirational Art
             </h1>
             <p className="text-base text-gold/80 sm:text-lg">
-              Elevate your space with hand-crafted art and memorabilia celebrating Florida State's 2013 national title run. Each piece is designed and authenticated by Bryan Stork, the championship center who lived every snap.
+              Celebrate Florida State's greatest moments with meticulously handcrafted artwork featuring legendary plays like "Max 246 Z-Post" and "The Last Drive". Each piece is laser-engraved with precision and passion for Seminole fans.
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
               <Link
@@ -58,8 +51,8 @@ export function HomePage() {
             <div className="relative flex aspect-square w-full max-w-sm items-center justify-center overflow-hidden rounded-[3rem] border border-gold/40 bg-[#faf8f3]/10 shadow-2xl shadow-black/40 backdrop-blur">
               <span className="absolute inset-0 bg-gradient-to-tr from-garnet/40 via-transparent to-garnet/10" aria-hidden />
               <img
-                src="/images/placeholders/product-placeholder.svg"
-                alt="BCS Sports Art sample"
+                src="/images/products/item-1-front.webp"
+                alt="The Last Play Max 246 Z-Post"
                 className="z-10 h-64 w-64 object-cover drop-shadow-2xl"
               />
             </div>
@@ -93,13 +86,13 @@ export function HomePage() {
             <div>
               <p className="font-heading text-sm uppercase tracking-[0.45em] text-garnet/60">Our Story</p>
               <h3 className="mt-3 font-heading text-3xl uppercase tracking-[0.2em] text-garnet">
-                Crafted by the Center of the Dynasty
+                Made with Pride for Seminole Nation
               </h3>
               <p className="mt-4 text-sm text-garnet/80">
-                Bryan Stork anchored the Florida State offensive line through the 2013 national championship season. Every product in the BCS Sports Art collection is designed, hand-signed, and authenticated by Bryan himself.
+                BCS Sports Art creates unique, handcrafted pieces that celebrate Florida State's legendary moments and inspire greatness. From play diagrams commemorating championship drives to motivational artwork for your space.
               </p>
               <p className="mt-4 text-sm text-garnet/80">
-                From locker room photography to game-used equipment displays, each piece is curated to bring Seminole pride front and center. Expect meticulous materials, archival quality printing, and finishing touches worthy of a trophy case.
+                Each item is carefully laser-engraved and crafted by hand using quality materials. Whether it's a coaster set for game day or a stunning wall piece showcasing "The Last Play", every product brings Seminole pride to life with attention to detail.
               </p>
             </div>
             <div className="space-y-6">
@@ -129,16 +122,16 @@ export function HomePage() {
         <div className="grid gap-6 md:grid-cols-3">
           {[
             {
-              title: "Insured Shipping",
-              description: "Every order ships insured with signature confirmation. Tracking details are delivered immediately after fulfillment.",
+              title: "FREE Shipping",
+              description: "Complimentary shipping on all orders. Your handcrafted FSU artwork delivered with care.",
             },
             {
-              title: "Certificate of Authenticity",
-              description: "Each limited piece includes a signed COA from Bryan Stork with holographic verification.",
+              title: "Handcrafted Quality",
+              description: "Each piece is meticulously laser-engraved and handmade with attention to detail and pride.",
             },
             {
-              title: "Concierge Support",
-              description: "Need framing guidance or custom inscriptions? Our team responds within one business day.",
+              title: "Fast Response",
+              description: "Questions about your order or custom requests? We respond quickly to ensure your satisfaction.",
             },
           ].map((policy) => (
             <div key={policy.title} className="rounded-3xl border border-garnet/10 bg-white p-6 text-center shadow-lg shadow-gold/10">
@@ -150,22 +143,22 @@ export function HomePage() {
       </section>
 
       <section className="mx-auto max-w-4xl rounded-[3rem] border border-garnet/15 bg-gradient-to-br from-garnet to-garnet-dark px-6 py-16 text-center text-gold shadow-2xl shadow-garnet/40">
-        <h3 className="font-heading text-3xl uppercase tracking-[0.3em]">Built for Champions</h3>
+        <h3 className="font-heading text-3xl uppercase tracking-[0.3em]">Go Noles!</h3>
         <p className="mt-4 text-sm text-gold/80">
-          Outfit your space with the pieces that defined a dynasty. Every detail is signed off by Bryan, ensuring authenticity from locker room to living room.
+          Show your Seminole pride with handcrafted artwork celebrating FSU's greatest moments. Every piece tells a story of championship excellence.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Link
             to="/products"
             className="rounded-full bg-gold px-6 py-3 text-sm font-semibold uppercase tracking-[0.35em] text-garnet transition hover:bg-gold/90"
           >
-            Explore the Catalog
+            Shop All Products
           </Link>
           <a
             href="mailto:hello@bcssportsart.com"
             className="rounded-full border border-gold/70 px-6 py-3 text-sm font-semibold uppercase tracking-[0.35em] text-gold transition hover:bg-gold/10"
           >
-            Request Custom Work
+            Contact Us
           </a>
         </div>
       </section>

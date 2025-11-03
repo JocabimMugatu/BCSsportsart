@@ -13,7 +13,7 @@ export function Footer() {
         <div className="max-w-sm space-y-3">
           <p className="font-heading text-xl uppercase tracking-[0.35em]">BCS Sports Art</p>
           <p className="text-sm leading-relaxed text-gold/80">
-            Championship-worthy memorabilia handcrafted by Bryan Stork. Authentic Florida State heritage, ready for your collection.
+            Handcrafted FSU memorabilia featuring legendary plays and inspirational art. Show your Seminole pride with unique, quality pieces.
           </p>
         </div>
 

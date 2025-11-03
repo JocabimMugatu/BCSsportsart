@@ -33,10 +33,10 @@ export function CatalogPage() {
             The Full Collection
           </p>
           <h1 className="mt-3 font-heading text-3xl uppercase tracking-[0.2em] text-garnet">
-            Shop Championship Artwork
+            Handcrafted FSU Memorabilia
           </h1>
           <p className="mt-2 max-w-xl text-sm text-garnet/70">
-            Explore 15 curated pieces celebrating Florida State's storied 2013 season. Every item is authenticated, carefully packaged, and ready to display.
+            Browse 16 unique pieces celebrating Florida State's legendary moments. Each item is handcrafted with precision and pride for Seminole fans everywhere.
           </p>
         </div>
         <div className="w-full max-w-sm">
@@ -50,7 +50,7 @@ export function CatalogPage() {
             <input
               id="search"
               type="search"
-              placeholder="Search memorabilia"
+              placeholder="Search products"
               value={searchTerm}
               onChange={(event) => setSearchTerm(event.target.value)}
               className="w-full border-none bg-transparent text-sm text-garnet placeholder:text-garnet/40 focus:outline-none"

@@ -1,6 +1,6 @@
 # BCS Sports Art Ecommerce Site
 
-A modern ecommerce experience for Bryan Stork's championship memorabilia collection. Built with React, TypeScript, Vite, Tailwind CSS, and Stripe.
+A modern ecommerce site for handcrafted FSU memorabilia and inspirational art. Built with React, TypeScript, Vite, Tailwind CSS, and Stripe.
 
 ## Getting Started
 
@@ -22,8 +22,9 @@ npm run preview
 
 Non-technical updates are handled from a single file:
 
-- `src/data/products.ts` contains all 15 product entries.
-- Each product includes `id`, `sku`, `name`, `price`, `description`, and `image` fields.
+- `src/data/products.ts` contains all 16 product entries.
+- Each product includes `id`, `sku`, `name`, `price`, `description`, `image`, and optional `images` fields.
+- The `images` field is an array that supports multiple product views (front/back/both).
 - Place new images in `public/images/...` (for example, `public/images/products/ring.jpg`) and update the `image` path accordingly (`"/images/products/ring.jpg"`).
 - Set `featured: true` to highlight a product on the home page.
 - `limitedEdition: true` adds the limited badge.

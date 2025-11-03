@@ -4,6 +4,7 @@ export interface Product {
   price: number;
   description: string;
   image: string;
+  images?: string[];
   sku: string;
   dimensions?: string;
   limitedEdition?: boolean;

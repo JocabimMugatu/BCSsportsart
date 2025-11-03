@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Reference materials (not needed in production)
+public/images/etsy-reference/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
