@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <defs>
+    <style>
+      .garnet { fill: #782F40; }
+      .gold { fill: #CEB888; }
+      .bold-text { font-family: 'Impact', 'Arial Black', sans-serif; font-weight: 900; }
+      .route-bold { stroke: #CEB888; stroke-width: 4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <linearGradient id="garnetGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#782F40;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8d3a4d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Bold background circle with play elements -->
+  <circle cx="200" cy="100" r="85" fill="url(#garnetGold)" opacity="0.1"/>
+  
+  <!-- Large spear/arrow through center (FSU inspired) -->
+  <path d="M 120 100 L 280 100" stroke="#782F40" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 280 100 L 265 90 M 280 100 L 265 110" stroke="#782F40" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 120 100 L 110 90 L 110 110 Z" class="garnet"/>
+  
+  <!-- X's and O's formation around text -->
+  <g transform="translate(80, 50)">
+    <line x1="-7" y1="-7" x2="7" y2="7" stroke="#782F40" stroke-width="4"/>
+    <line x1="7" y1="-7" x2="-7" y2="7" stroke="#782F40" stroke-width="4"/>
+  </g>
+  
+  <g transform="translate(320, 50)">
+    <line x1="-7" y1="-7" x2="7" y2="7" stroke="#782F40" stroke-width="4"/>
+    <line x1="7" y1="-7" x2="-7" y2="7" stroke="#782F40" stroke-width="4"/>
+  </g>
+  
+  <circle cx="80" cy="150" r="10" stroke="#CEB888" stroke-width="4" fill="none"/>
+  <circle cx="320" cy="150" r="10" stroke="#CEB888" stroke-width="4" fill="none"/>
+  
+  <!-- Bold diagonal routes -->
+  <path d="M 80 150 L 160 110" class="route-bold"/>
+  <polygon points="160,110 152,112 154,118" class="gold"/>
+  
+  <path d="M 320 150 L 240 110" class="route-bold"/>
+  <polygon points="240,110 248,112 246,118" class="gold"/>
+  
+  <path d="M 80 50 L 160 80" class="route-bold"/>
+  <polygon points="160,80 152,78 154,84" class="gold"/>
+  
+  <path d="M 320 50 L 240 80" class="route-bold"/>
+  <polygon points="240,80 248,78 246,84" class="gold"/>
+  
+  <!-- Bold text with strong presence -->
+  <text x="200" y="95" text-anchor="middle" class="bold-text" font-size="46" fill="#782F40" stroke="#782F40" stroke-width="1">BCS</text>
+  <text x="200" y="125" text-anchor="middle" class="bold-text" font-size="32" fill="#CEB888" stroke="#CEB888" stroke-width="0.5">ART</text>
+  
+  <!-- Field yard line accent -->
+  <rect x="170" y="140" width="60" height="3" class="gold" opacity="0.6"/>
+  <rect x="185" y="138" width="2" height="7" class="gold" opacity="0.6"/>
+  <rect x="200" y="138" width="2" height="7" class="gold" opacity="0.6"/>
+  <rect x="215" y="138" width="2" height="7" class="gold" opacity="0.6"/>
+  
+  <!-- Decorative formation squares -->
+  <rect x="40" y="90" width="15" height="15" stroke="#782F40" stroke-width="2" fill="none" opacity="0.4"/>
+  <rect x="345" y="90" width="15" height="15" stroke="#782F40" stroke-width="2" fill="none" opacity="0.4"/>
+  
+  <!-- Small playsheet notes accent -->
+  <circle cx="200" cy="35" r="3" class="garnet"/>
+  <line x1="200" y1="35" x2="200" y2="65" stroke="#782F40" stroke-width="1.5" stroke-dasharray="2,2" opacity="0.5"/>
+</svg>

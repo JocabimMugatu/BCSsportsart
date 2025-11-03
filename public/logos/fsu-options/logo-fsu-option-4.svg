@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <defs>
+    <style>
+      .garnet { fill: #782F40; }
+      .gold { fill: #CEB888; }
+      .modern-text { font-family: 'Helvetica Neue', 'Arial', sans-serif; font-weight: 300; letter-spacing: 2px; }
+      .bold-text { font-family: 'Helvetica Neue', 'Arial', sans-serif; font-weight: 700; }
+      .line-thin { stroke: #782F40; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+      .line-gold { stroke: #CEB888; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    </style>
+  </defs>
+  
+  <!-- Minimalist play diagram frame -->
+  <circle cx="200" cy="60" r="25" stroke="#782F40" stroke-width="2" fill="none"/>
+  
+  <!-- Clean geometric routes from center -->
+  <path d="M 200 85 L 200 110" class="line-thin"/>
+  
+  <!-- Left route -->
+  <path d="M 175 60 L 120 60" class="line-gold"/>
+  <path d="M 120 60 L 100 45" class="line-gold"/>
+  <polygon points="100,45 107,46 105,51" class="gold"/>
+  
+  <!-- Right route -->
+  <path d="M 225 60 L 280 60" class="line-gold"/>
+  <path d="M 280 60 L 300 45" class="line-gold"/>
+  <polygon points="300,45 293,46 295,51" class="gold"/>
+  
+  <!-- Diagonal routes -->
+  <path d="M 185 80 L 140 110" class="line-thin"/>
+  <circle cx="140" cy="110" r="3" class="garnet"/>
+  
+  <path d="M 215 80 L 260 110" class="line-thin"/>
+  <circle cx="260" cy="110" r="3" class="garnet"/>
+  
+  <!-- Modern text -->
+  <text x="200" y="145" text-anchor="middle" class="bold-text garnet" font-size="52">BCS</text>
+  <text x="200" y="170" text-anchor="middle" class="modern-text gold" font-size="22">ART</text>
+  
+  <!-- Minimalist hash marks -->
+  <line x1="150" y1="185" x2="250" y2="185" stroke="#CEB888" stroke-width="1" opacity="0.5"/>
+  <line x1="165" y1="183" x2="165" y2="187" stroke="#CEB888" stroke-width="1" opacity="0.5"/>
+  <line x1="200" y1="183" x2="200" y2="187" stroke="#CEB888" stroke-width="1" opacity="0.5"/>
+  <line x1="235" y1="183" x2="235" y2="187" stroke="#CEB888" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Small X markers for clean look -->
+  <g transform="translate(85, 25)" opacity="0.6">
+    <line x1="-3" y1="-3" x2="3" y2="3" stroke="#782F40" stroke-width="1.5"/>
+    <line x1="3" y1="-3" x2="-3" y2="3" stroke="#782F40" stroke-width="1.5"/>
+  </g>
+  
+  <g transform="translate(315, 25)" opacity="0.6">
+    <line x1="-3" y1="-3" x2="3" y2="3" stroke="#782F40" stroke-width="1.5"/>
+    <line x1="3" y1="-3" x2="-3" y2="3" stroke="#782F40" stroke-width="1.5"/>
+  </g>
+  
+  <!-- Spear accent (FSU inspiration) -->
+  <path d="M 200 30 L 200 20 M 195 25 L 200 20 L 205 25" stroke="#CEB888" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <defs>
+    <style>
+      .garnet { fill: #782F40; }
+      .gold { fill: #CEB888; }
+      .text { font-family: 'Arial Black', 'Arial Bold', sans-serif; font-weight: 900; }
+      .diagram-line { stroke: #782F40; stroke-width: 2; fill: none; stroke-linecap: round; }
+      .x-mark { stroke: #782F40; stroke-width: 3; stroke-linecap: round; }
+      .o-mark { stroke: #CEB888; stroke-width: 3; fill: none; }
+    </style>
+  </defs>
+  
+  <!-- Play Formation Lines -->
+  <line x1="50" y1="150" x2="150" y2="80" class="diagram-line" stroke-dasharray="3,3"/>
+  <line x1="350" y1="150" x2="250" y2="80" class="diagram-line" stroke-dasharray="3,3"/>
+  
+  <!-- Arrow Routes -->
+  <path d="M 50 150 Q 100 120, 150 90" class="diagram-line"/>
+  <polygon points="150,90 145,95 148,90 143,88" class="garnet"/>
+  
+  <path d="M 350 150 Q 300 120, 250 90" class="diagram-line"/>
+  <polygon points="250,90 255,95 252,90 257,88" class="garnet"/>
+  
+  <!-- X Players -->
+  <g transform="translate(50, 150)">
+    <line x1="-6" y1="-6" x2="6" y2="6" class="x-mark"/>
+    <line x1="6" y1="-6" x2="-6" y2="6" class="x-mark"/>
+  </g>
+  
+  <g transform="translate(350, 150)">
+    <line x1="-6" y1="-6" x2="6" y2="6" class="x-mark"/>
+    <line x1="6" y1="-6" x2="-6" y2="6" class="x-mark"/>
+  </g>
+  
+  <!-- O Players -->
+  <circle cx="150" cy="80" r="8" class="o-mark"/>
+  <circle cx="250" cy="80" r="8" class="o-mark"/>
+  
+  <!-- Central O (Quarterback/Center) -->
+  <circle cx="200" cy="110" r="10" class="o-mark" stroke-width="4"/>
+  
+  <!-- Main Text -->
+  <text x="200" y="115" text-anchor="middle" class="text garnet" font-size="42">BCS</text>
+  <text x="200" y="145" text-anchor="middle" class="text gold" font-size="28">Art</text>
+  
+  <!-- Hash marks decoration -->
+  <line x1="100" y1="170" x2="300" y2="170" stroke="#782F40" stroke-width="1" opacity="0.3"/>
+  <line x1="110" y1="168" x2="110" y2="172" stroke="#782F40" stroke-width="1" opacity="0.3"/>
+  <line x1="150" y1="168" x2="150" y2="172" stroke="#782F40" stroke-width="1" opacity="0.3"/>
+  <line x1="200" y1="168" x2="200" y2="172" stroke="#782F40" stroke-width="1" opacity="0.3"/>
+  <line x1="250" y1="168" x2="250" y2="172" stroke="#782F40" stroke-width="1" opacity="0.3"/>
+  <line x1="290" y1="168" x2="290" y2="172" stroke="#782F40" stroke-width="1" opacity="0.3"/>
+</svg>
