@@ -1,0 +1,19 @@
+<svg width="220" height="60" viewBox="0 0 220 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Option 3: Circular Emblem with Script -->
+  
+  <!-- Outer circle -->
+  <circle cx="30" cy="30" r="24" fill="none" stroke="#782F40" stroke-width="2"/>
+  
+  <!-- Inner circle accent -->
+  <circle cx="30" cy="30" r="20" fill="#782F40"/>
+  
+  <!-- BCS monogram -->
+  <text x="30" y="38" font-family="Times New Roman, serif" font-size="20" font-weight="bold" fill="#CFA67A" text-anchor="middle" letter-spacing="1">BCS</text>
+  
+  <!-- Brand name with script styling -->
+  <text x="65" y="24" font-family="Georgia, serif" font-size="18" font-weight="600" fill="#782F40" letter-spacing="1">BCS Sports Art</text>
+  <text x="65" y="40" font-family="Georgia, serif" font-size="9" font-style="italic" fill="#782F40" letter-spacing="2">EST. CHAMPIONSHIP LEGACY</text>
+  
+  <!-- Decorative flourish -->
+  <path d="M 65 42 Q 110 45 155 42" stroke="#CFA67A" stroke-width="1" fill="none"/>
+</svg>
