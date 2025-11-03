@@ -21,7 +21,7 @@ export const products: Product[] = [
     description:
       "Premium hand-stretched canvas featuring Bryan Stork hoisting the 2013 crystal football. Deep garnet tones with metallic gold highlights.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "24" x 36"",
+    dimensions: '24" x 36"',
     limitedEdition: true,
     featured: true,
   },
@@ -33,7 +33,7 @@ export const products: Product[] = [
     description:
       "Authentic Riddell mini helmet with Bryan Stork's signature, mounted on a custom hardwood base with engraved brass nameplate.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "7" x 5" x 5"",
+    dimensions: '7" x 5" x 5"',
     limitedEdition: true,
   },
   {
@@ -44,7 +44,7 @@ export const products: Product[] = [
     description:
       "Shadowbox presentation of Bryan's garnet-and-gold Adidas gloves from the 2013 championship season. Includes COA and action photo.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "18" x 22"",
+    dimensions: '18" x 22"',
     limitedEdition: true,
   },
   {
@@ -55,7 +55,7 @@ export const products: Product[] = [
     description:
       "High-definition lithograph capturing the confetti celebration at the Rose Bowl. Printed on archival stock with metallic accents.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "18" x 24"",
+    dimensions: '18" x 24"',
   },
   {
     id: "bcs-locker-room-print",
@@ -65,7 +65,7 @@ export const products: Product[] = [
     description:
       "Candid locker room moment minutes after securing the title, celebrating the brotherhood that powered the dynasty.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "16" x 20"",
+    dimensions: '16" x 20"',
   },
   {
     id: "bcs-golden-snaps",
@@ -75,7 +75,7 @@ export const products: Product[] = [
     description:
       "Triptych photo series of the game-winning drive's decisive snaps, rendered in sepia with gold foil stamping.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "12" x 36"",
+    dimensions: '12" x 36"',
   },
   {
     id: "bcs-game-plan-board",
@@ -85,7 +85,7 @@ export const products: Product[] = [
     description:
       "Replica sideline board highlighting the key protections from the championship game, annotated by Bryan Stork.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "24" x 30"",
+    dimensions: '24" x 30"',
   },
   {
     id: "bcs-ring-render",
@@ -95,7 +95,7 @@ export const products: Product[] = [
     description:
       "Detailed render of the official Florida State championship ring, spotlighting every stone and engraved detail.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "14" x 14"",
+    dimensions: '14" x 14"',
     featured: true,
   },
   {
@@ -106,7 +106,7 @@ export const products: Product[] = [
     description:
       "Limited portrait print blending illustration and photography to celebrate Bryan's leadership on the offensive line.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "18" x 24"",
+    dimensions: '18" x 24"',
     limitedEdition: true,
   },
   {
@@ -117,7 +117,7 @@ export const products: Product[] = [
     description:
       "Encapsulated piece of Rose Bowl turf from the championship game paired with a commemorative nameplate and photo.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "6" x 8"",
+    dimensions: '6" x 8"',
   },
   {
     id: "bcs-championship-ticket",
@@ -127,7 +127,7 @@ export const products: Product[] = [
     description:
       "Floating acrylic display featuring a replica Rose Bowl ticket with engraved stats and opponent info.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "5" x 7"",
+    dimensions: '5" x 7"',
   },
   {
     id: "bcs-akk-tribute",
@@ -137,7 +137,7 @@ export const products: Product[] = [
     description:
       "Metallic print honoring the 2013 offensive line unit with laser-etched signatures and garnet gradient backdrop.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "20" x 32"",
+    dimensions: '20" x 32"',
   },
   {
     id: "bcs-game-day-playbook",
@@ -147,7 +147,7 @@ export const products: Product[] = [
     description:
       "High-resolution reproduction of Bryan's annotated playbook pages from the championship week prep.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "17" x 22"",
+    dimensions: '17" x 22"',
   },
   {
     id: "bcs-fsu-mosaic",
@@ -157,7 +157,7 @@ export const products: Product[] = [
     description:
       "Garnet and gold mosaic collage featuring key plays, player portraits, and fan energy from the title run.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "20" x 30"",
+    dimensions: '20" x 30"',
   },
   {
     id: "bcs-goal-line-print",
@@ -167,7 +167,7 @@ export const products: Product[] = [
     description:
       "Panoramic photograph capturing the decisive goal line stand, finished with archival matte and metallic nameplate.",
     image: "/images/placeholders/product-placeholder.svg",
-    dimensions: "12" x 48"",
+    dimensions: '12" x 48"',
     featured: true,
   },
 ];
