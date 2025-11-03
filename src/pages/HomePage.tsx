@@ -51,8 +51,8 @@ export function HomePage() {
             <div className="relative flex aspect-square w-full max-w-sm items-center justify-center overflow-hidden rounded-[3rem] border border-gold/40 bg-[#faf8f3]/10 shadow-2xl shadow-black/40 backdrop-blur">
               <span className="absolute inset-0 bg-gradient-to-tr from-garnet/40 via-transparent to-garnet/10" aria-hidden />
               <img
-                src="/images/products/item-1-front.webp"
-                alt="The Last Play Max 246 Z-Post"
+                src="/images/products/item-3.webp"
+                alt="The Last Drive - All 9 Plays"
                 className="z-10 h-64 w-64 object-cover drop-shadow-2xl"
               />
             </div>
